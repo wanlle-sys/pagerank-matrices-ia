@@ -48,10 +48,7 @@ Ranking final: **C > A > B > D**. El método de la potencia converge en 37 itera
    ```
    (En Windows también puedes usar `py pagerank.py`).
 
-## Video explicativo
-
-[Enlace al video en YouTube](PEGA_AQUI_EL_ENLACE)
-
 ## Autor
 
-[Tu nombre] · [Asignatura] · [Fecha]
+## Wanllely M Montero · 2026-1949 · 4/12/2026
+
