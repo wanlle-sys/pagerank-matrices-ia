@@ -1,4 +1,4 @@
-# PageRank con operaciones matriciales
+# PageRank con operaciones matriciales.
 
 Proyecto de investigación: **Aplicación de las operaciones matriciales en Inteligencia Artificial**.
 
